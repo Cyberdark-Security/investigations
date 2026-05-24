@@ -44,9 +44,6 @@ Estamos trabajando para profesionalizar aún más este repositorio siguiendo est
 3.  **Automatización 🤖:** Integración de CI/CD para validación de contenido y limpieza de metadatos.
 4.  **Accesibilidad 📄:** Conversión de documentos clave a formato Markdown para mejor lectura web.
 
-> [!TIP]
-> Puedes consultar el [Informe Detallado de Mejoras](./REPORT.md) para conocer el plan técnico completo.
-
 ---
 
 ## 📄 Licencia
@@ -56,5 +53,5 @@ Este proyecto se distribuye bajo la licencia **GNU General Public License v3.0**
 ---
 
 <p align="center">
-  Hecho con ❤️ para la comunidad de Ciberseguridad
+  Happy Hacking by Cyberdark
 </p>
